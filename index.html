@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>João Gabriel | Mini Bio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="">
+
+<header class="header hero-header" id="inicio">
+  <div class="container nav">
+    <a href="index.html" class="logo">JG</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="menu" id="menu">
+      <a href="index.html" class="active">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="projetos.html">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+
+  <div class="container hero">
+    <div class="hero-text">
+      <p class="tag">Estudante de Ciência da Computação</p>
+      <h1>João Gabriel Coutinho</h1>
+      <p class="intro">
+        Meu site pessoal para apresentar minha trajetória acadêmica, meus projetos
+        e minhas habilidades em desenvolvimento e tecnologia.
+      </p>
+
+      <div class="hero-actions">
+        <a href="projetos.html" class="btn btn-primary">Ver projetos</a>
+        <button class="btn btn-secondary" id="themeButton">Alternar tema</button>
+      </div>
+    </div>
+
+    <div class="hero-photo">
+      <img src="img/IMG_2328.png" alt="Foto de perfil de João Gabriel" />
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section" id="sobre">
+    <div class="container">
+      <div class="section-title">
+        <p class="section-label">Sobre mim</p>
+        <h2>Quem sou eu</h2>
+      </div>
+
+      <div class="about-card">
+        <p>
+          Sou estudante de Ciência da Computação com foco em Cybersegurança, interessado na proteção de sistemas, dados e aplicações contra ameaças digitais. Possuo conhecimento em desenvolvimento backend e banco de dados, o que me permite compreender não apenas como sistemas são construídos, mas também onde estão suas principais vulnerabilidades.
+        </p>
+
+        <p id="extraBio" class="hidden-text">
+          Ao longo da minha formação, venho me dedicando ao estudo de boas práticas de segurança, incluindo validação de entradas, controle de acesso, prevenção de vulnerabilidades (como SQL Injection e falhas do OWASP Top 10), além de conceitos fundamentais de segurança da informação como confidencialidade, integridade e disponibilidade.
+          Tenho experiência com tecnologias como Python, MySQL, JavaScript e ferramentas de controle de versão como Git, aplicando esses conhecimentos no desenvolvimento de projetos práticos com foco em segurança e estruturação eficiente.
+        </p>
+
+        <div class="about-info">
+          <div class="info-box">
+            <span>Curso</span>
+            <strong>Ciência da Computação</strong>
+          </div>
+          <div class="info-box">
+            <span>Foco</span>
+            <strong>CyberSecurity, Banco de Dados e Programação</strong>
+          </div>
+          <div class="info-box">
+            <span>Interesse</span>
+            <strong>Tecnologia e projetos práticos</strong>
+          </div>
+        </div>
+
+        <button class="btn btn-primary" id="showMoreBtn">Mostrar mais</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt-bg" id="habilidades">
+    <div class="container">
+      <div class="section-title">
+        <p class="section-label">Habilidades</p>
+        <h2>Tecnologias e competências</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>HTML</h3>
+          <p>Estruturação semântica de páginas e organização do conteúdo.</p>
+        </div>
+        <div class="skill-card">
+          <h3>Autenticação e Segurança</h3>
+          <p>Implementação de login, controle de acesso por perfis e gerenciamento de sessões.</p>
+        </div>
+        <div class="skill-card">
+          <h3>Segurança no Backend</h3>
+          <p>Validação de dados, controle de acesso e prevenção de vulnerabilidades em aplicações.</p>
+        </div>
+        <div class="skill-card">
+          <h3>Python</h3>
+          <p>Desenvolvimento de scripts, automação e lógica de processamento de dados.</p>
+        </div>
+        <div class="skill-card">
+          <h3>MySQL</h3>
+          <p>Modelagem, consultas SQL, procedures, triggers e banco de dados.</p>
+        </div>
+        <div class="skill-card">
+          <h3>Git e GitHub</h3>
+          <p>Versionamento, organização de repositórios e publicação de projetos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contato">
+    <div class="container">
+      <div class="section-title">
+        <p class="section-label">Contato</p>
+        <h2>Fale comigo</h2>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="contact-text">
+          <p>
+            Você pode usar o formulário ao lado para enviar uma mensagem.
+            Preencha seus dados e aguarde.
+          </p>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" placeholder="Digite seu nome" />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Digite seu email" />
+
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="6" placeholder="Digite sua mensagem"></textarea>
+
+          <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+          <p id="formMessage" class="form-message"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-content">
+    <div>
+      <h3>João Gabriel</h3>
+      <p>Mini biografia desenvolvida para a disciplina de Programação Web e Mobile.</p>
+    </div>
+
+    <div class="social-links">
+      <a href="mailto:joaocoutinhomoura@hotmail.com">Email</a>
+      <a href="https://github.com/joaocoutinhomoura" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/joão-gabriel-coutinho-g-moura-7b7981196/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </div>
+
+  <p class="copyright">© <span id="currentYear"></span> João Gabriel. Todos os direitos reservados.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
